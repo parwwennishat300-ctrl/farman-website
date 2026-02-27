@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Farman's Website</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(to right, blue, purple);
+            font-family: Arial, sans-serif;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 20px;
+            border: none;
+            border-radius: 10px;
+            background-color: white;
+            cursor: pointer;
+        }
+
+        h1 {
+            color: white;
+            font-size: 35px;
+        }
+    </style>
+</head>
+<body>
+
+    <button onclick="showMessage()">Click Here</button>
+
+    <script>
+        function showMessage() {
+            document.body.innerHTML = "<h1>Welcome to Farman's Website 🎉</h1>";
+        }
+    </script>
+
+</body>
+</html>
